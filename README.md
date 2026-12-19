@@ -1,2 +1,4 @@
-# New-idea
-YouTube Smart Notes
+# nexa ai 
+ai
+
+

@@ -1,0 +1,14 @@
+NexaAI/
+│
+├── server.js
+├── package.json
+├── index.html
+├── .env.example
+├── .gitignore
+├── LICENSE
+├── README.md
+│
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    └── index.css
